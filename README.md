@@ -62,9 +62,21 @@ XYZ整数座標とワールド座標を GridToWorld / WorldToGrid で相互変�
 ![3連結以上](docs/images/highlight_3.png)
 ![スポーンタイマー](docs/images/spawn_timer.png)
 
+## Blueprint実装ファイル
+
+制作プロジェクトから抜粋したBlueprint、Widget Blueprint、列挙型・構造体のファイルを、元のフォルダ構成のまま掲載しています。
+
+- [Blueprint実装ファイル一覧](Content/DicePuzzle/Blueprints/)
+- [BP_BoardManager.uasset](Content/DicePuzzle/Blueprints/BP_BoardManager.uasset)：盤面の管理、移動・消去判定、イベント生成
+- [BP_BoardEventPlayer.uasset](Content/DicePuzzle/Blueprints/BP_BoardEventPlayer.uasset)：イベントの順序制御と演出
+- [BP_Dice.uasset](Content/DicePuzzle/Blueprints/BP_Dice.uasset)：ダイスの面状態、外観、ハイライト
+- [FBoardEvent.uasset](Content/DicePuzzle/Blueprints/FBoardEvent.uasset)：イベントキューに用いる構造体
+
+UE 5.2のバイナリ形式（.uasset）のため、GitHub上ではノードグラフを直接表示できません。上記の技術説明とBlueprint画像で主な実装を確認できます。実ファイルにはUE標準素材や非掲載アセットへの参照が残るため、UE 5.2系のEditor側でも、依存不足による読み込み・コンパイルエラーが発生する可能性があります。この抜粋だけで閲覧・コンパイル・実行できることは保証しません。完全な制作プロジェクト、第三者素材の原本、UE標準素材の原本は掲載していません。
+
 ## 掲載範囲
 
-本リポジトリは作品紹介・技術解説用です。画像は制作当時の記録から抜粋しています。完全なUnreal Engineプロジェクト、編集可能な第三者素材、実行ファイルは含みません。掲載資料だけではゲームを起動できません。技術説明は制作時の記録に基づきます。
+本リポジトリは作品紹介・技術解説用です。画像は制作当時の記録から抜粋しています。完全なUnreal Engineプロジェクト、編集可能な第三者素材、実行ファイルは含みません。掲載資料および抜粋Blueprintだけではゲームを起動できません。技術説明は制作時の記録に基づきます。
 
 ## クレジット
 
